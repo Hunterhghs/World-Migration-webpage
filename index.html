@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The World's Changing Face | Global Migration & Ethnic Landscape</title>
+    <meta name="description"
+        content="An in-depth exploration of how migration, fertility shifts, and ethnic blending are reshaping the global demographic landscape through 2100 and beyond.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <svg class="logo-svg" width="28" height="28" viewBox="0 0 28 28">
+                    <circle cx="14" cy="14" r="12" fill="none" stroke="url(#logoGrad)" stroke-width="2" />
+                    <circle cx="14" cy="14" r="5" fill="url(#logoGrad)" />
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0" y1="0" x2="28" y2="28">
+                            <stop offset="0%" stop-color="#4f8cff" />
+                            <stop offset="100%" stop-color="#a855f7" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">Global Demographics</span>
+            </a>
+            <div class="nav-links">
+                <a href="#overview" class="nav-link">Overview</a>
+                <a href="#europe" class="nav-link">Europe</a>
+                <a href="#africa" class="nav-link">Africa</a>
+                <a href="#migration" class="nav-link">Migration</a>
+                <a href="#blending" class="nav-link">Blending</a>
+                <a href="#future" class="nav-link">Future</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#overview" class="mobile-nav-link">Overview</a>
+        <a href="#europe" class="mobile-nav-link">Europe</a>
+        <a href="#africa" class="mobile-nav-link">Africa</a>
+        <a href="#migration" class="mobile-nav-link">Migration</a>
+        <a href="#blending" class="mobile-nav-link">Blending</a>
+        <a href="#future" class="mobile-nav-link">Future</a>
+    </div>
+
+    <!-- Hero -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge"><span class="badge-dot"></span><span>Global Demographic Analysis</span></div>
+            <h1 class="hero-title">
+                <span class="title-line">The World's</span>
+                <span class="title-line title-accent">Changing Face</span>
+            </h1>
+            <p class="hero-subtitle">
+                Europe's population is vanishing. Africa's is surging. And centuries of relatively stable
+                ethnic geographies are being rewritten by migration and intermarriage at an unprecedented scale.
+            </p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="750" data-suffix="M">0</span>
+                    <span class="stat-label">Europe Today</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="520" data-suffix="M">0</span>
+                    <span class="stat-label">Europe by 2100</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="1500" data-suffix="M">0</span>
+                    <span class="stat-label">Africa Today</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="3900" data-suffix="M">0</span>
+                    <span class="stat-label">Africa by 2100</span>
+                </div>
+            </div>
+            <a href="#overview" class="hero-cta">
+                Explore the Data
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5" />
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- Overview -->
+    <section class="section section-dark" id="overview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">The Big Picture</span>
+                <h2 class="section-title">Three Forces Reshaping Humanity</h2>
+                <p class="section-desc">
+                    The 21st century's demographic transformation is driven by three interlocking forces:
+                    diverging fertility rates, record migration flows, and accelerating ethnic blending.
+                </p>
+            </div>
+            <div class="levers-grid">
+                <div class="lever-card" data-animate>
+                    <div class="lever-icon">
+                        <svg viewBox="0 0 48 48" width="44" height="44">
+                            <path d="M24 4v40M8 28c0-8.84 7.16-16 16-16s16 7.16 16 16" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" />
+                            <circle cx="24" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+                            <path d="M14 38h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Fertility Collapse</h3>
+                    <p>Europe and East Asia have fallen far below replacement (2.1). Most of the continent is at
+                        1.2–1.5. Meanwhile Africa remains above 4.0 — a gap that compounds over decades.</p>
+                    <div class="lever-metric">
+                        <span class="lever-num">1.5</span>
+                        <span class="lever-unit">Europe avg fertility vs 4.3 in Africa</span>
+                    </div>
+                </div>
+                <div class="lever-card" data-animate>
+                    <div class="lever-icon icon-cyan">
+                        <svg viewBox="0 0 48 48" width="44" height="44">
+                            <path d="M6 24h36M24 6v36" stroke="currentColor" stroke-width="1" opacity="0.3" />
+                            <path d="M6 30 C14 18, 22 18, 28 24 S40 14, 44 8" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" />
+                            <circle cx="6" cy="30" r="3" fill="currentColor" opacity="0.5" />
+                            <circle cx="44" cy="8" r="3" fill="currentColor" opacity="0.5" />
+                        </svg>
+                    </div>
+                    <h3>Record Migration</h3>
+                    <p>304 million international migrants worldwide. The OECD recorded 6.5M new permanent immigrants in
+                        2023 alone — a historic record — pouring into ageing societies.</p>
+                    <div class="lever-metric">
+                        <span class="lever-num cyan">6.5M</span>
+                        <span class="lever-unit">New OECD immigrants in 2023</span>
+                    </div>
+                </div>
+                <div class="lever-card" data-animate>
+                    <div class="lever-icon icon-purple">
+                        <svg viewBox="0 0 48 48" width="44" height="44">
+                            <circle cx="18" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2" />
+                            <circle cx="30" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2" />
+                            <circle cx="24" cy="30" r="10" fill="none" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Ethnic Blending</h3>
+                    <p>US interracial marriage surged from 3% to 17%. 33.8M Americans now identify as multiracial. Once
+                        a society becomes multiethnic, mixing compounds each generation.</p>
+                    <div class="lever-metric">
+                        <span class="lever-num purple">33.8M</span>
+                        <span class="lever-unit">Americans identifying as multiracial</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EUROPE (EXPANDED - PRIMARY FOCUS) ============ -->
+    <section class="section" id="europe">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag tag-rose">Demographic Winter</span>
+                <h2 class="section-title">Europe's Disappearing Population</h2>
+                <p class="section-desc">
+                    With fertility persistently below replacement, Europe is undergoing the most dramatic
+                    peacetime population decline in recorded history. The continent is not merely shrinking —
+                    it is being fundamentally transformed.
+                </p>
+            </div>
+
+            <!-- Fertility Comparison Chart -->
+            <div class="chart-section" data-animate>
+                <h3 class="chart-title">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-rose)"
+                        stroke-width="2">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                    </svg>
+                    Fertility Rates: Europe vs Replacement
+                </h3>
+                <div class="bar-chart" id="fertilityChart">
+                    <div class="bar-row">
+                        <span class="bar-label">South Korea</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-rose" data-width="13" style="width:0%"><span>0.72</span></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">Spain</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-rose" data-width="24" style="width:0%"><span>1.19</span></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">Italy</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-rose" data-width="24" style="width:0%"><span>1.24</span></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">Germany</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-rose" data-width="27" style="width:0%"><span>1.36</span></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">UK</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-blue" data-width="33" style="width:0%"><span>1.63</span></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">France</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-blue" data-width="36" style="width:0%"><span>1.79</span></div>
+                        </div>
+                    </div>
+                    <div class="bar-row replacement-line">
+                        <span class="bar-label">Replacement Level</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-green" data-width="42" style="width:0%"><span>2.10</span></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">Nigeria</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-amber" data-width="100" style="width:0%"><span>5.10</span></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="chart-note">Every European country is below the 2.1 replacement threshold. Most are far below.
+                </p>
+            </div>
+
+            <!-- Population Decline Projection -->
+            <div class="chart-section" data-animate>
+                <h3 class="chart-title">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-rose)"
+                        stroke-width="2">
+                        <path d="M3 3v18h18" />
+                        <path d="M7 16l4-4 4 2 6-8" />
+                    </svg>
+                    Europe's Population Trajectory: 2000–2100
+                </h3>
+                <div class="line-chart-container">
+                    <svg class="line-chart" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid meet">
+                        <!-- Grid -->
+                        <line x1="80" y1="20" x2="80" y2="260" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+                        <line x1="80" y1="260" x2="760" y2="260" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+                        <line x1="80" y1="140" x2="760" y2="140" stroke="rgba(255,255,255,0.05)" stroke-width="1"
+                            stroke-dasharray="4" />
+                        <line x1="80" y1="80" x2="760" y2="80" stroke="rgba(255,255,255,0.05)" stroke-width="1"
+                            stroke-dasharray="4" />
+                        <line x1="80" y1="200" x2="760" y2="200" stroke="rgba(255,255,255,0.05)" stroke-width="1"
+                            stroke-dasharray="4" />
+                        <!-- Y axis labels -->
+                        <text x="70" y="264" fill="rgba(255,255,255,0.4)" font-size="11" text-anchor="end">400M</text>
+                        <text x="70" y="204" fill="rgba(255,255,255,0.4)" font-size="11" text-anchor="end">550M</text>
+                        <text x="70" y="144" fill="rgba(255,255,255,0.4)" font-size="11" text-anchor="end">700M</text>
+                        <text x="70" y="84" fill="rgba(255,255,255,0.4)" font-size="11" text-anchor="end">850M</text>
+                        <text x="70" y="24" fill="rgba(255,255,255,0.4)" font-size="11" text-anchor="end">1000M</text>
+                        <!-- X axis labels -->
+                        <text x="80" y="280" fill="rgba(255,255,255,0.4)" font-size="11"
+                            text-anchor="middle">2000</text>
+                        <text x="216" y="280" fill="rgba(255,255,255,0.4)" font-size="11"
+                            text-anchor="middle">2020</text>
+                        <text x="352" y="280" fill="rgba(255,255,255,0.4)" font-size="11"
+                            text-anchor="middle">2040</text>
+                        <text x="488" y="280" fill="rgba(255,255,255,0.4)" font-size="11"
+                            text-anchor="middle">2060</text>
+                        <text x="624" y="280" fill="rgba(255,255,255,0.4)" font-size="11"
+                            text-anchor="middle">2080</text>
+                        <text x="760" y="280" fill="rgba(255,255,255,0.4)" font-size="11"
+                            text-anchor="middle">2100</text>
+                        <!-- Europe line (declining) -->
+                        <defs>
+                            <linearGradient id="europeLineGrad" x1="0" y1="0" x2="800" y2="0">
+                                <stop offset="0%" stop-color="#4f8cff" />
+                                <stop offset="100%" stop-color="#f43f5e" />
+                            </linearGradient>
+                            <linearGradient id="europeAreaGrad" x1="0" y1="0" x2="0" y2="300">
+                                <stop offset="0%" stop-color="rgba(244,63,94,0.15)" />
+                                <stop offset="100%" stop-color="rgba(244,63,94,0)" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Fill area -->
+                        <path class="chart-area"
+                            d="M80,108 L148,104 L216,100 L284,106 L352,118 L420,138 L488,162 L556,188 L624,210 L692,228 L760,242 L760,260 L80,260 Z"
+                            fill="url(#europeAreaGrad)" />
+                        <!-- Line -->
+                        <path class="chart-line"
+                            d="M80,108 L148,104 L216,100 L284,106 L352,118 L420,138 L488,162 L556,188 L624,210 L692,228 L760,242"
+                            fill="none" stroke="url(#europeLineGrad)" stroke-width="3" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <!-- Data points -->
+                        <circle cx="80" cy="108" r="4" fill="#4f8cff" />
+                        <circle cx="216" cy="100" r="4" fill="#6366f1" />
+                        <circle cx="352" cy="118" r="4" fill="#a855f7" />
+                        <circle cx="488" cy="162" r="4" fill="#ec4899" />
+                        <circle cx="624" cy="210" r="4" fill="#f43f5e" />
+                        <circle cx="760" cy="242" r="4" fill="#f43f5e" />
+                        <!-- Annotations -->
+                        <text x="216" y="90" fill="#6366f1" font-size="11" text-anchor="middle" font-weight="600">~750M
+                            (peak)</text>
+                        <text x="760" y="256" fill="#f43f5e" font-size="11" text-anchor="end"
+                            font-weight="600">~520M</text>
+                    </svg>
+                </div>
+                <p class="chart-note">UN medium-variant projection. Europe loses over 200 million people by century's
+                    end — a 30% decline from peak.</p>
+            </div>
+
+            <!-- Europe's Share of World Population -->
+            <div class="chart-section" data-animate>
+                <h3 class="chart-title">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-rose)"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 2a10 10 0 0 1 0 20" />
+                    </svg>
+                    Europe's Share of Global Population
+                </h3>
+                <div class="donut-row">
+                    <div class="donut-item">
+                        <svg class="donut-chart" viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.06)"
+                                stroke-width="12" />
+                            <circle cx="60" cy="60" r="50" fill="none" stroke="#4f8cff" stroke-width="12"
+                                stroke-dasharray="314" stroke-dashoffset="236" transform="rotate(-90 60 60)"
+                                class="donut-fill" data-offset="236" />
+                            <text x="60" y="56" fill="white" font-size="20" font-weight="800"
+                                text-anchor="middle">25%</text>
+                            <text x="60" y="72" fill="rgba(255,255,255,0.5)" font-size="10" text-anchor="middle">of
+                                world</text>
+                        </svg>
+                        <span class="donut-label">1950</span>
+                    </div>
+                    <div class="donut-item">
+                        <svg class="donut-chart" viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.06)"
+                                stroke-width="12" />
+                            <circle cx="60" cy="60" r="50" fill="none" stroke="#a855f7" stroke-width="12"
+                                stroke-dasharray="314" stroke-dashoffset="276" transform="rotate(-90 60 60)"
+                                class="donut-fill" data-offset="276" />
+                            <text x="60" y="56" fill="white" font-size="20" font-weight="800"
+                                text-anchor="middle">12%</text>
+                            <text x="60" y="72" fill="rgba(255,255,255,0.5)" font-size="10" text-anchor="middle">of
+                                world</text>
+                        </svg>
+                        <span class="donut-label">2025</span>
+                    </div>
+                    <div class="donut-item">
+                        <svg class="donut-chart" viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.06)"
+                                stroke-width="12" />
+                            <circle cx="60" cy="60" r="50" fill="none" stroke="#f43f5e" stroke-width="12"
+                                stroke-dasharray="314" stroke-dashoffset="295" transform="rotate(-90 60 60)"
+                                class="donut-fill" data-offset="295" />
+                            <text x="60" y="56" fill="white" font-size="20" font-weight="800"
+                                text-anchor="middle">6%</text>
+                            <text x="60" y="72" fill="rgba(255,255,255,0.5)" font-size="10" text-anchor="middle">of
+                                world</text>
+                        </svg>
+                        <span class="donut-label">2100</span>
+                    </div>
+                </div>
+                <p class="chart-note">From one-quarter of humanity to barely one-twentieth in 150 years.</p>
+            </div>
+
+            <!-- Country-level stats -->
+            <div class="stat-cards-row" data-animate>
+                <div class="stat-card">
+                    <div class="stat-card-num rose">-30%</div>
+                    <div class="stat-card-title">Projected Decline</div>
+                    <div class="stat-card-sub">750M → 520M by 2100</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-num rose">81.7%</div>
+                    <div class="stat-card-title">England & Wales "White"</div>
+                    <div class="stat-card-sub">Down from 86.0% in 2011</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-num rose">10.1%</div>
+                    <div class="stat-card-title">Multi-Ethnic Households</div>
+                    <div class="stat-card-sub">England & Wales, up from 8.7%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-num rose">49%</div>
+                    <div class="stat-card-title">Birmingham White British</div>
+                    <div class="stat-card-sub">Already below majority (2021)</div>
+                </div>
+            </div>
+
+            <!-- European Cities Already Transformed -->
+            <div class="chart-section" data-animate>
+                <h3 class="chart-title">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-rose)"
+                        stroke-width="2">
+                        <rect x="3" y="11" width="4" height="10" rx="1" />
+                        <rect x="10" y="6" width="4" height="15" rx="1" />
+                        <rect x="17" y="3" width="4" height="18" rx="1" />
+                    </svg>
+                    European Cities: Ethnic Majority Below or Near 50%
+                </h3>
+                <div class="h-bar-chart">
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Brussels<br><small>migration background</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-rose" data-width="75" style="width:0%"><span>75%</span></div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Amsterdam<br><small>foreign-born / background</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-rose" data-width="56" style="width:0%"><span>56%</span></div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Birmingham<br><small>non-White British</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-orange" data-width="51" style="width:0%"><span>51%</span></div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Leicester<br><small>non-White British</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-orange" data-width="60" style="width:0%"><span>60%</span></div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Slough<br><small>non-White British</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-orange" data-width="65" style="width:0%"><span>65%</span></div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Luton<br><small>non-White British</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-orange" data-width="68" style="width:0%"><span>68%</span></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="chart-note">Census data (2021). Several major European cities have already crossed the point
+                    where the historic ethnic majority is a minority.</p>
+            </div>
+
+            <!-- Quote -->
+            <div class="quote-block" data-animate>
+                <blockquote>
+                    "Europe is not merely shrinking — it is undergoing an identity transformation.
+                    When births fall below replacement, composition becomes entirely dependent on
+                    migration policy and integration patterns. Europe is moving from a birth-driven
+                    demographic regime to a policy-and-migration-mediated one."
+                </blockquote>
+            </div>
+
+            <!-- Age Structure Comparison -->
+            <div class="chart-section" data-animate>
+                <h3 class="chart-title">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-rose)"
+                        stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                        <circle cx="9" cy="7" r="4" />
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                    Median Age: The Ageing Divide
+                </h3>
+                <div class="age-comparison">
+                    <div class="age-item europe-age">
+                        <div class="age-circle">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.06)"
+                                    stroke-width="10" />
+                                <circle cx="60" cy="60" r="50" fill="none" stroke="#f43f5e" stroke-width="10"
+                                    stroke-dasharray="314" stroke-dashoffset="160" transform="rotate(-90 60 60)" />
+                                <text x="60" y="58" fill="white" font-size="26" font-weight="800"
+                                    text-anchor="middle">44.4</text>
+                                <text x="60" y="74" fill="rgba(255,255,255,0.5)" font-size="10"
+                                    text-anchor="middle">years</text>
+                            </svg>
+                        </div>
+                        <span class="age-label">Europe</span>
+                        <span class="age-sub">Oldest continent</span>
+                    </div>
+                    <div class="age-vs">vs</div>
+                    <div class="age-item africa-age">
+                        <div class="age-circle">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.06)"
+                                    stroke-width="10" />
+                                <circle cx="60" cy="60" r="50" fill="none" stroke="#f59e0b" stroke-width="10"
+                                    stroke-dasharray="314" stroke-dashoffset="252" transform="rotate(-90 60 60)" />
+                                <text x="60" y="58" fill="white" font-size="26" font-weight="800"
+                                    text-anchor="middle">19.7</text>
+                                <text x="60" y="74" fill="rgba(255,255,255,0.5)" font-size="10"
+                                    text-anchor="middle">years</text>
+                            </svg>
+                        </div>
+                        <span class="age-label">Africa</span>
+                        <span class="age-sub">Youngest continent</span>
+                    </div>
+                </div>
+                <p class="chart-note">Europe's median age is 44.4 — more than double Africa's 19.7. One continent has a
+                    surplus of workers; the other a surplus of retirees.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Africa Rising -->
+    <section class="section section-dark" id="africa">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag tag-amber">Population Surge</span>
+                <h2 class="section-title">Africa's Unstoppable Rise</h2>
+                <p class="section-desc">
+                    Africa is projected to contribute approximately <strong>62% of all global population growth</strong>
+                    between now and 2050. It is the single biggest structural shift of the century.
+                </p>
+            </div>
+
+            <!-- Africa Population Bar Chart -->
+            <div class="chart-section" data-animate>
+                <h3 class="chart-title">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-amber)"
+                        stroke-width="2">
+                        <rect x="3" y="11" width="4" height="10" rx="1" />
+                        <rect x="10" y="6" width="4" height="15" rx="1" />
+                        <rect x="17" y="3" width="4" height="18" rx="1" />
+                    </svg>
+                    Africa's Population Growth
+                </h3>
+                <div class="bar-chart">
+                    <div class="bar-row">
+                        <span class="bar-label">2000</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-amber" data-width="21" style="width:0%"><span>0.8B (13%)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">2025</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-amber" data-width="38" style="width:0%"><span>1.5B (18%)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">2050</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-amber" data-width="64" style="width:0%"><span>2.5B (26%)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">2100</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-amber" data-width="100" style="width:0%"><span>3.9B (39%)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="split-cards">
+                <div class="info-card" data-animate>
+                    <div class="info-card-icon">
+                        <svg viewBox="0 0 40 40" width="36" height="36">
+                            <circle cx="20" cy="12" r="6" fill="none" stroke="var(--accent-amber)" stroke-width="2" />
+                            <path d="M8 34c0-6.627 5.373-12 12-12s12 5.373 12 12" fill="none"
+                                stroke="var(--accent-amber)" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h4>Why Africa Grows</h4>
+                    <p>Even as fertility <em>declines</em>, Africa's extremely young age structure means large absolute
+                        growth for decades. When half the population hasn't yet had children, momentum is built in.</p>
+                </div>
+                <div class="info-card" data-animate>
+                    <div class="info-card-icon">
+                        <svg viewBox="0 0 40 40" width="36" height="36">
+                            <rect x="4" y="6" width="32" height="28" rx="4" fill="none" stroke="var(--accent-amber)"
+                                stroke-width="2" />
+                            <path d="M4 14h32M14 14v20M26 14v20" stroke="var(--accent-amber)" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <h4>The Consequences</h4>
+                    <p>Africa's growth will shape global labour markets, urbanisation trajectories, migration corridors,
+                        and — inevitably — the global ancestry and identity mix for the rest of the century.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Migration -->
+    <section class="section" id="migration">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag tag-cyan">Global Flows</span>
+                <h2 class="section-title">Migration: Small Share, Outsized Impact</h2>
+                <p class="section-desc">
+                    International migrants are only <strong>3.7% of the world's population</strong>.
+                    But composition changes don't require migration to be "most people" — they require it to be
+                    <em>concentrated</em> and <em>persistent</em>, especially into low-fertility destinations.
+                </p>
+            </div>
+
+            <div class="stat-cards-row four-col" data-animate>
+                <div class="stat-card">
+                    <div class="stat-card-num cyan">304M</div>
+                    <div class="stat-card-title">International Migrants</div>
+                    <div class="stat-card-sub">Worldwide, mid-2024</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-num cyan">6.5M</div>
+                    <div class="stat-card-title">New OECD Immigrants</div>
+                    <div class="stat-card-sub">2023 — historic record</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-num cyan">2.7M</div>
+                    <div class="stat-card-title">Asylum Applications</div>
+                    <div class="stat-card-sub">OECD 2023 — also a record</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-num cyan">3.7%</div>
+                    <div class="stat-card-title">World Share</div>
+                    <div class="stat-card-sub">Of global population are migrants</div>
+                </div>
+            </div>
+
+            <div class="callout" data-animate>
+                <div class="callout-icon-wrap">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)"
+                        stroke-width="2">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                    </svg>
+                </div>
+                <div class="callout-body">
+                    <h4>The Mechanical Link</h4>
+                    <p>Sustained migration into low-fertility destinations raises diversity and — over time — increases
+                        multi-ancestry populations through family formation. This is how a 3.7% minority reshapes the
+                        composition of entire nations across generations.</p>
+                </div>
+            </div>
+
+            <!-- US Cities breakdown -->
+            <div class="chart-section" data-animate>
+                <h3 class="chart-title">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)"
+                        stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    Major Western Cities: Non-Historic-Majority Share
+                </h3>
+                <div class="h-bar-chart">
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Detroit<br><small>Non-Hispanic White</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-cyan" data-width="90" style="width:0%"><span>90% non-NHW</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Miami<br><small>Non-Hispanic White</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-cyan" data-width="88" style="width:0%"><span>88% non-NHW</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Houston<br><small>Non-Hispanic White</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-cyan" data-width="77" style="width:0%"><span>77% non-NHW</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">New York<br><small>Non-Hispanic White</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-blue" data-width="69" style="width:0%"><span>69% non-NHW</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">London<br><small>Non-White British</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-blue" data-width="63" style="width:0%"><span>63% non-WB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="h-bar-row">
+                        <span class="h-bar-label">Brussels<br><small>Migration background</small></span>
+                        <div class="h-bar-track">
+                            <div class="h-bar-fill bar-purple" data-width="75" style="width:0%"><span>75%</span></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="chart-note">Many of the world's most prominent Western cities have already become
+                    majority-minority.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ethnic Blending -->
+    <section class="section section-dark" id="blending">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag tag-purple">The Quiet Compounding</span>
+                <h2 class="section-title">Ethnic Blending & Intermixing</h2>
+                <p class="section-desc">
+                    Even if migration slows, intermarriage can continue shifting the ethnicity landscape
+                    for generations. Once a society becomes meaningfully multiethnic, mixing <strong>compounds over
+                        time</strong>.
+                </p>
+            </div>
+
+            <!-- Intermarriage timeline -->
+            <div class="timeline" data-animate>
+                <div class="timeline-track"></div>
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-year">1967</div>
+                    <div class="tl-card">
+                        <h4>US Interracial Marriage: 3%</h4>
+                        <p>Only 3% of newlyweds married outside their race or ethnicity.</p>
+                        <div class="mini-bar">
+                            <div class="mini-fill purple" data-width="3"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-year">2015</div>
+                    <div class="tl-card">
+                        <h4>US Interracial Marriage: 17%</h4>
+                        <p>A 5.7× increase — nearly one in six newlyweds chose a different background.</p>
+                        <div class="mini-bar">
+                            <div class="mini-fill purple" data-width="17"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-year">2020</div>
+                    <div class="tl-card">
+                        <h4>Multi-Racial Americans: 33.8 Million</h4>
+                        <p>10.2% of the US population now identifies as two or more races.</p>
+                        <div class="mini-bar">
+                            <div class="mini-fill purple" data-width="10"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-year">2100</div>
+                    <div class="tl-card">
+                        <h4>US Projection: ~36% Mixed/Multi-Ancestry</h4>
+                        <p>European ancestry drops to ~31%. Mixed becomes the largest single category.</p>
+                        <div class="mini-bar">
+                            <div class="mini-fill purple" data-width="36"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- US Ethnicity Shift Chart -->
+            <div class="chart-section" data-animate>
+                <h3 class="chart-title">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-purple)"
+                        stroke-width="2">
+                        <path d="M3 3v18h18" />
+                        <path d="M7 16l4-4 4 2 6-8" />
+                    </svg>
+                    United States: Ethnicity Shift 2025 → 2100
+                </h3>
+                <div class="stacked-bars">
+                    <div class="stacked-bar-item">
+                        <div class="stacked-year">2025</div>
+                        <div class="stacked-track">
+                            <div class="stacked-seg seg-euro" style="width:57.5%"><span>European 57.5%</span></div>
+                            <div class="stacked-seg seg-latino" style="width:18%"><span>Hispanic 18%</span></div>
+                            <div class="stacked-seg seg-african" style="width:13%"><span>African 13%</span></div>
+                            <div class="stacked-seg seg-asian" style="width:6%"><span>Asian 6%</span></div>
+                            <div class="stacked-seg seg-mixed" style="width:5.5%"><span>Mixed 5.5%</span></div>
+                        </div>
+                    </div>
+                    <div class="stacked-bar-item">
+                        <div class="stacked-year">2060</div>
+                        <div class="stacked-track">
+                            <div class="stacked-seg seg-euro" style="width:44.3%"><span>European 44.3%</span></div>
+                            <div class="stacked-seg seg-latino" style="width:20%"><span>Hispanic 20%</span></div>
+                            <div class="stacked-seg seg-african" style="width:12%"><span>African 12%</span></div>
+                            <div class="stacked-seg seg-asian" style="width:6%"><span>Asian 6%</span></div>
+                            <div class="stacked-seg seg-mixed" style="width:17.7%"><span>Mixed 17.7%</span></div>
+                        </div>
+                    </div>
+                    <div class="stacked-bar-item">
+                        <div class="stacked-year">2100</div>
+                        <div class="stacked-track">
+                            <div class="stacked-seg seg-euro" style="width:31.3%"><span>Euro 31.3%</span></div>
+                            <div class="stacked-seg seg-latino" style="width:16%"><span>Hisp 16%</span></div>
+                            <div class="stacked-seg seg-african" style="width:10%"><span>Afr 10%</span></div>
+                            <div class="stacked-seg seg-asian" style="width:6.7%"><span>Asian</span></div>
+                            <div class="stacked-seg seg-mixed" style="width:36%"><span>Mixed 36%</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stacked-legend">
+                    <span class="leg-item"><span class="leg-dot" style="background:#4f8cff"></span>European</span>
+                    <span class="leg-item"><span class="leg-dot" style="background:#f59e0b"></span>Hispanic</span>
+                    <span class="leg-item"><span class="leg-dot" style="background:#10b981"></span>African</span>
+                    <span class="leg-item"><span class="leg-dot" style="background:#22d3ee"></span>Asian</span>
+                    <span class="leg-item"><span class="leg-dot" style="background:#a855f7"></span>Mixed</span>
+                </div>
+                <p class="chart-note">Scenario projection. By 2100, "Mixed/Multi-Ancestry" becomes the single largest
+                    category in the United States.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future -->
+    <section class="section" id="future">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Looking Ahead</span>
+                <h2 class="section-title">Implications: What Changes?</h2>
+                <p class="section-desc">
+                    If the 21st century's direction is "more African" in population share and "more blended"
+                    in multi-ancestry identity, the consequences are less about labels and more about systems.
+                </p>
+            </div>
+
+            <div class="implications-grid">
+                <div class="impl-card" data-animate>
+                    <div class="impl-icon-wrap">
+                        <svg viewBox="0 0 40 40" width="36" height="36">
+                            <rect x="4" y="20" width="8" height="16" rx="2" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                            <rect x="16" y="12" width="8" height="24" rx="2" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                            <rect x="28" y="4" width="8" height="32" rx="2" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h4>Labour Markets</h4>
+                    <p>Ageing societies increasingly compete for workers, while youthful ones face the challenge and
+                        opportunity of job creation at scale.</p>
+                </div>
+                <div class="impl-card" data-animate>
+                    <div class="impl-icon-wrap">
+                        <svg viewBox="0 0 40 40" width="36" height="36">
+                            <rect x="6" y="14" width="12" height="22" rx="2" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                            <rect x="22" y="6" width="12" height="30" rx="2" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                            <line x1="6" y1="20" x2="18" y2="20" stroke="currentColor" stroke-width="1.5" />
+                            <line x1="22" y1="14" x2="34" y2="14" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <h4>Cities & Infrastructure</h4>
+                    <p>Migration and youth bulges concentrate growth in urban corridors; housing becomes a core
+                        integration bottleneck.</p>
+                </div>
+                <div class="impl-card" data-animate>
+                    <div class="impl-icon-wrap">
+                        <svg viewBox="0 0 40 40" width="36" height="36">
+                            <circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="2" />
+                            <path d="M20 4v32M4 20h32M8 10l24 20M32 10L8 30" stroke="currentColor" stroke-width="1"
+                                opacity="0.5" />
+                        </svg>
+                    </div>
+                    <h4>Politics & Representation</h4>
+                    <p>Multiethnic societies renegotiate national stories, representation, and fairness norms —
+                        sometimes smoothly, sometimes turbulently.</p>
+                </div>
+                <div class="impl-card" data-animate>
+                    <div class="impl-icon-wrap">
+                        <svg viewBox="0 0 40 40" width="36" height="36">
+                            <path d="M20 4 C10 4 4 12 4 20s6 16 16 16 16-8 16-16S30 4 20 4z" fill="none"
+                                stroke="currentColor" stroke-width="2" />
+                            <path d="M20 4c-4 4-6 10-6 16s2 12 6 16c4-4 6-10 6-16S24 8 20 4z" fill="none"
+                                stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <h4>Identity & Ancestry</h4>
+                    <p>"Mixed" becomes less an exception and more a default in global cities, while some regions remain
+                        relatively homogeneous.</p>
+                </div>
+            </div>
+
+            <div class="closing-quote" data-animate>
+                <blockquote>
+                    <p>"Demography is not destiny — but it is pressure."</p>
+                </blockquote>
+                <p class="closing-text">
+                    The story of the century is not one trend — it's the interaction of fertility, migration,
+                    and family formation. Where will school-age populations explode? Where will pension systems
+                    strain? Where will migration corridors intensify? Where will identity become more fluid —
+                    and where will it remain sticky?
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sources -->
+    <section class="section section-dark" id="sources">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">References</span>
+                <h2 class="section-title">Data Sources</h2>
+            </div>
+            <div class="sources-grid">
+                <div class="source-item"><span class="src-org">United Nations</span><span class="src-detail">World
+                        Population Prospects (medium variant)</span></div>
+                <div class="source-item"><span class="src-org">OECD</span><span class="src-detail">International
+                        Migration Outlook 2024</span></div>
+                <div class="source-item"><span class="src-org">Migration Policy Institute</span><span
+                        class="src-detail">International migrant stock estimates (mid-2024)</span></div>
+                <div class="source-item"><span class="src-org">Pew Research Center</span><span
+                        class="src-detail">Interracial/interethnic intermarriage trends</span></div>
+                <div class="source-item"><span class="src-org">US Census Bureau</span><span class="src-detail">2020
+                        Census — Race & Ethnicity data</span></div>
+                <div class="source-item"><span class="src-org">ONS (UK)</span><span class="src-detail">Census 2021 —
+                        Ethnic group data</span></div>
+                <div class="source-item"><span class="src-org">Population Reference Bureau</span><span
+                        class="src-detail">Africa's share of global growth</span></div>
+                <div class="source-item"><span class="src-org">Our World in Data</span><span
+                        class="src-detail">Fertility rate trends & UN projections</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <svg width="22" height="22" viewBox="0 0 28 28">
+                        <circle cx="14" cy="14" r="12" fill="none" stroke="url(#logoGrad2)" stroke-width="2" />
+                        <circle cx="14" cy="14" r="5" fill="url(#logoGrad2)" />
+                        <defs>
+                            <linearGradient id="logoGrad2" x1="0" y1="0" x2="28" y2="28">
+                                <stop offset="0%" stop-color="#4f8cff" />
+                                <stop offset="100%" stop-color="#a855f7" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>Global Demographics</span>
+                </div>
+                <p class="footer-text">An informational resource on global demographic change. Data from the UN, OECD,
+                    census bureaus, and leading research institutions.</p>
+                <p class="footer-copy">&copy; 2026 Hunter Hughes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
